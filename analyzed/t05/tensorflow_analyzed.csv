@@ -1,0 +1,238 @@
+name_1,email_1,name_2,email_2,c1,c2,c3.1,c3.2,c4,c5,c6,c7,c8,FP
+Alen Huang,quic_weilhuan@quicinc.com,Ivan Zhang,ivan@ivanzhang.ca,0.7,0.3529411764705882,0.5,0.8,False,False,False,False,False,FP
+YenChenLin,yenchenlin1994@gmail.com,Yu-Cheng Ling,ycling@google.com,0.7272727272727273,0.5,0.5882352941176471,0.0,False,False,False,False,False,FP
+Alen Huang,quic_weilhuan@quicinc.com,Ivan Zhang,ivan@ivanzhang.ca,0.7,0.3529411764705882,0.5,0.8,False,False,False,False,False,FP
+YenChenLin,yenchenlin1994@gmail.com,Yu-Cheng Ling,ycling@google.com,0.7272727272727273,0.5,0.5882352941176471,0.0,False,False,False,False,False,FP
+Julian Amann,julian.amann@tum.de,Julian Berman,Julian@GrayVines.com,0.8,0.5555555555555556,1.0,0.5454545454545454,False,False,False,False,False,FP
+David Norman,DavidNorman@users.noreply.github.com,David Refaeli,32735496+MaverickMeerkat@users.noreply.github.com,0.64,0.2857142857142857,1.0,0.3076923076923077,False,False,False,False,False,FP
+Aavishkar Mishra,58372823+aavishkarmishra@users.noreply.github.com,Ashish Kumar Ram,ashish.ram88@gmail.com,0.625,0.4444444444444444,0.5333333333333333,0.4,False,False,False,False,False,FP
+Brian Diesel,brian@designcondition.com,Ilango R,ilangokul@gmail.com,0.4,0.4285714285714286,0.5454545454545454,0.0,False,False,True,False,False,FP
+Huanming Fang,huanmingf@google.com,Zhangqiang,zhangqiang-hf@loongson.cn,0.6086956521739131,0.6363636363636364,0.6666666666666667,0.0,False,False,False,False,False,FP
+Ilango R,ilangokul@gmail.com,Ilya Persky,ilya.persky@gmail.com,0.5263157894736843,0.4,0.6,0.2857142857142857,True,False,False,False,False,FP
+Wang, Yanzhang,wangsiyu,siyu.wsy@gmail.com,0.6666666666666667,0.0,0.6666666666666667,1.0,False,False,False,False,False,FP
+Jack Hessel,jmhessel@gmail.com,Jake Hall,jakeh@graphcore.ai,0.6,0.3076923076923077,0.75,0.4,False,False,False,False,False,FP
+Scott Main,smain@google.com,Song Ziming,s.ziming@hotmail.com,0.5714285714285714,0.6153846153846154,0.4444444444444444,0.6,False,False,False,False,False,FP
+Aravindh Balaji,77819568+aravindhbalaji1985@users.noreply.github.com,H. Vetinari,h.vetinari@gmx.com,0.4,0.2702702702702703,0.2222222222222222,0.2857142857142857,False,False,False,True,False,FP
+Aiden Scandella,ai@uber.com,redwrasse,mail@redwrasse.io,0.25,0.6666666666666667,0.2857142857142857,0.0,False,False,False,False,False,FP
+Hanna Revinskaya,annarev@google.com,Serge Panev,spanev@nvidia.com,0.2962962962962963,0.6153846153846154,0.0,0.2666666666666667,False,False,False,False,False,FP
+Adam Paszke,apaszke@google.com,Piotr Padlewski,prazek@google.com,0.3846153846153846,0.6153846153846154,0.0,0.5333333333333333,False,False,False,False,False,FP
+Jongbin Park,jjong@google.com,Seunghoon Park,seunghoonpark@google.com,0.6153846153846154,0.2222222222222222,0.375,1.0,False,False,False,False,False,FP
+Jason Zaman,jasonzaman@gmail.com,Julian Amann,julian.amann@tum.de,0.6956521739130435,0.6363636363636364,0.5454545454545454,0.8,False,False,False,False,False,FP
+Jeff Carpenter,jeffcarp@chromium.org,Jeffrey A. Dean,jeff@google.com,0.5714285714285714,0.6666666666666667,0.7272727272727273,0.4,False,False,False,False,False,FP
+Cheng Ren,1428327+chengren311@users.noreply.github.com,Michael Reneer,michaelreneer@google.com,0.6086956521739131,0.375,0.5,0.6666666666666667,True,False,False,False,False,FP
+An Jiaoyang,516756148@qq.com,Jan Jongboom,janjongboom@gmail.com,0.6086956521739131,0.0,0.8,0.5,False,True,False,False,False,FP
+AidanGG,AidanGG@users.noreply.github.com,Dan Jarvis,dan@cookbrite.com,0.3529411764705882,0.6,0.6,0.0,False,False,False,False,False,FP
+Piotr Czapla,github@piotrczapla.com,Piotr Stanczyk,stanczyk@google.com,0.6153846153846154,0.1428571428571429,1.0,0.2857142857142857,False,False,False,False,False,FP
+Pallavi G,pallavi.g@intel.com,Yishuang Pang,ypang@google.com,0.2727272727272727,0.4285714285714286,0.1333333333333333,0.4,True,False,False,False,False,FP
+902449@58880@bigcat_chen@ASIC,bigcat_chen@himax.com.tw,chengzhi chen,chenzhiwo@139.com,0.3157894736842105,0.4,0.303030303030303,0.0,False,False,True,False,False,FP
+Calpa Liu,calpaliu@gmail.com,Chao Liu,yijinliu@gmail.com,0.7058823529411764,0.375,0.4444444444444444,1.0,False,False,True,False,False,FP
+SOLARIS,jinhoyang@snu.ac.kr,ouyang jin,oyjmical@gmail.com,0.3529411764705882,0.3529411764705882,0.3076923076923077,0.0,False,False,True,False,False,FP
+Steven Hickson,shickson@google.com,Steven Toribio,toribiosteven@google.com,0.6428571428571428,0.2857142857142857,1.0,0.2857142857142857,False,False,False,False,False,FP
+Dan Dascalescu,dandv@google.com,Daniel Mané,danmane@google.com,0.48,0.5,0.6666666666666667,0.2857142857142857,False,True,False,False,False,FP
+Ou Changkun,hi@changkun.us,kcoul,kieran.coulter@gmail.com,0.25,0.125,0.5714285714285714,0.0,False,True,False,False,False,FP
+Jonah Kohn,51345541+jonah-kohn@users.noreply.github.com,Jonathan,sifreed77@gmail.com,0.6666666666666667,0.0,0.7692307692307692,0.0,False,False,False,False,False,FP
+David Davis,ddavis-2015@users.noreply.github.com,ddavis-2015,ddavis@xtech.com,0.5714285714285714,0.7058823529411764,0.5333333333333333,0.0,True,False,False,False,False,TP
+Haitang Hu,hthu@google.com,Stephan Herhut,herhut@google.com,0.5,0.6,0.4285714285714286,0.5,True,False,False,False,False,FP
+Abin Shahab,ashahab@linkedin.com,Amit Sabne,asabne@google.com,0.5714285714285714,0.6153846153846154,0.5,0.5454545454545454,False,False,False,False,False,FP
+Tian Lin,tianlin@google.com,Yaning Liang,yaning@google.com,0.6,0.6153846153846154,0.4,0.75,False,False,False,False,False,FP
+Abid K,abidrahman2@gmail.com,Frank Laub,frank.laub@intel.com,0.25,0.2857142857142857,0.2222222222222222,0.0,True,False,False,False,False,FP
+Joe Castagneri,jcastagneri@gmail.com,John Cater,jcater@google.com,0.6666666666666667,0.7058823529411764,0.5714285714285714,0.6666666666666667,False,False,False,False,False,FP
+raymondxyang,zihao.yang@microsoft.com,卜居,zhaoyongke@yeah.net,0.0,0.7,0.0,1.0,False,False,False,False,False,FP
+G. Ari Aye,ariaye@google.com,tetris,tang.raphael@gmail.com,0.2666666666666667,0.4444444444444444,0.0,0.0,False,True,False,False,False,FP
+Michael,konobeev.michael@gmail.com,MichelBr,michel.brabants@gmail.com,0.8,0.3870967741935484,0.8,1.0,False,False,False,False,False,FP
+ShengYang1,yang.sheng@intel.com,Yaning Liang,yaning@google.com,0.4545454545454546,0.625,0.5,0.0,False,False,False,False,False,FP
+Asim Shankar,ashankar@google.com,Karel Ha,mathemage@gmail.com,0.4,0.3529411764705882,0.2222222222222222,0.4444444444444444,False,False,True,False,False,FP
+Ce Zheng,zce@google.com,Cheng Chang,myairia@gmail.com,0.631578947368421,0.0,0.5714285714285714,0.6,False,False,False,False,False,FP
+Zhangqiang,zhangqiang-hf@loongson.cn,Zongheng Yang,zongheng.y@gmail.com,0.6086956521739131,0.4347826086956522,0.5555555555555556,0.0,False,False,False,False,False,FP
+G. Ari Aye,ariaye@google.com,gaurides,gauri1.deshpande@intel.com,0.5882352941176471,0.4545454545454546,0.2222222222222222,0.0,False,True,False,False,False,FP
+Michael Reneer,michaelreneer@google.com,Zachary Streeter,Zachary.Streeter@amd.com,0.6,0.5517241379310345,0.4285714285714286,0.7142857142857143,False,False,False,False,False,FP
+Ryan Kung,ryankung@ieee.org,Ryan Nett,JNett96@gmail.com,0.6666666666666667,0.0,1.0,0.25,False,False,False,True,False,FP
+HARI SHANKAR,hari@etacompute.com,Jaya Shankar,jshankar@nvidia.com,0.75,0.5,0.25,1.0,True,False,False,False,False,FP
+A. Unique TensorFlower,nobody@tensorflow.org,wenhao.hu,wenhao.hu@leapmind.io,0.2068965517241379,0.2666666666666667,0.2222222222222222,0.0,False,True,False,False,False,FP
+Deron Eriksson,deron@us.ibm.com,angerson,angerson@users.noreply.github.com,0.5454545454545454,0.6153846153846154,0.6153846153846154,0.0,False,False,False,False,False,FP
+Micael Carvalho,mcoaky@gmail.com,Michele Colombo,m.colombo@biobeats.com,0.6,0.4,0.7692307692307692,0.4,False,False,False,False,False,FP
+Li-Wen Chang,lchang20@illinois.edu,Wanlu Zhang,wanluzhang@google.com,0.6363636363636364,0.5555555555555556,0.4,0.8,False,False,False,False,False,FP
+Frank Li,lif@google.com,Li Lao,llao@google.com,0.2857142857142857,0.2857142857142857,0.0,0.4,False,False,False,True,False,FP
+Patrick Nguyen,drpng@google.com,Victor Peng,zpeng@nuro.ai,0.4,0.6,0.3076923076923077,0.4,False,False,False,False,False,FP
+Harsha HS,harsha.havanurshamsundara@amd.com,Harshit Monish,hmonish@nvidia.com,0.6086956521739131,0.25,0.7692307692307692,0.25,False,False,False,False,False,FP
+Tiansheng Yao,tyao@google.com,Yanan Cao,ycao@google.com,0.5454545454545454,0.75,0.4285714285714286,0.6666666666666667,False,False,False,False,False,FP
+Amin Benarieb,aminbenarieb@users.noreply.github.com,Benjamin Klimczak,benjamin.klimczak@arm.com,0.4,0.3448275862068966,0.6666666666666667,0.125,False,True,False,False,False,FP
+Denis Gorbachev,denis.d.gorbachev@gmail.com,Divya S,divyasreepat@google.com,0.2727272727272727,0.3448275862068966,0.4,0.0,False,False,True,False,False,FP
+Daniel Rasmussen,daniel.rasmussen@appliedbrainresearch.com,Daniel Situnayake,dan@edgeimpulse.com,0.6060606060606061,0.3157894736842105,1.0,0.3157894736842105,False,False,False,True,False,FP
+Feng Wang,wffw@google.com,Yangzihao Wang,yangzihao@google.com,0.6086956521739131,0.0,0.3076923076923077,1.0,False,False,False,False,False,FP
+Bhatu,bhatu@google.com,Christopher Bate,cbate@nvidia.com,0.2857142857142857,0.6,0.25,0.0,False,False,False,False,False,FP
+Rama ketineni,rama.ketineni@intel.com,Raman Sarokin,sorokin@google.com,0.6153846153846154,0.4,0.8888888888888888,0.4,False,False,False,False,False,FP
+Feiyang Chen,chenfeiyang@bjfu.edu.cn,Yi Yang,ahyangyi@gmail.com,0.5263157894736843,0.5263157894736843,0.2222222222222222,0.25,False,False,True,False,False,FP
+J Alammar,alammar@gmail.com,JKurland,joshua.kurland@outlook.com,0.3529411764705882,0.2857142857142857,0.2222222222222222,0.0,False,True,False,False,False,FP
+Hanhan Wang,hanchung@google.com,王振华 (Zhenhua WANG),i@jackwish.net,0.6666666666666667,0.0,0.0,0.5,False,False,False,False,False,FP
+Donovan Ong,donovanOng@users.noreply.github.com,chengzhi chen,loongdna@gmail.com,0.25,0.4444444444444444,0.1333333333333333,0.2857142857142857,True,False,False,False,False,FP
+Dustin Tran,trandustin@google.com,Justine Tunney,jart@google.com,0.64,0.2857142857142857,0.7692307692307692,0.4,False,False,False,False,False,FP
+Shaogang Wang,shawnw@nvidia.com,Yifan WANG,yifanwang1993@gmail.com,0.6086956521739131,0.3157894736842105,0.3076923076923077,1.0,False,False,False,False,False,FP
+Aadhitya A,aadhitya864@gmail.com,pshiko,pshiko.sparrow@gmail.com,0.25,0.24,0.2857142857142857,0.0,True,False,False,False,False,FP
+Martin Patz,martin@recogni.com,Pat Notz,patn@google.com,0.5263157894736843,0.6,0.4444444444444444,0.5,False,False,False,False,False,FP
+Letian Kang,letian.kang@intel.com,Xiao Yang,blackyang@users.noreply.github.com,0.6,0.6,0.4,0.75,False,False,False,False,False,FP
+Luke Iwanski,luke@codeplay.com,luke iwanski,luke@codeplay.com,1.0,1.0,1.0,1.0,False,False,False,False,True,TP
+Fei Sun,sunfei.china@outlook.com,Tzu-Wei Sung,windqaq@gmail.com,0.6666666666666667,0.3157894736842105,0.4444444444444444,0.8571428571428572,False,False,False,False,False,FP
+Cheng Ren,1428327+chengren311@users.noreply.github.com,Penghao Cen,cenph@caicloud.io,0.6,0.25,0.5,0.6666666666666667,False,False,False,False,False,FP
+Ben,bbarsdell@nvidia.com,Ben,bstriner@gmail.com,1.0,0.3529411764705882,1.0,1.0,False,False,False,False,False,FP
+Yao Zhang,yaozhang@google.com,qiao hai-jun,qiaohaijun@users.noreply.github.com,0.6,0.5555555555555556,0.5714285714285714,0.5454545454545454,False,False,False,False,False,FP
+Chih Cheng Liang,chihchengliang@gmail.com,ZihengJiang,ziheng@apache.org,0.6666666666666667,0.5,0.2666666666666667,0.0,False,False,False,False,False,FP
+Feng Wang,3171807+lionelfeng@users.noreply.github.com,Jun Wang,halley.wj12@gmail.com,0.7058823529411764,0.2068965517241379,0.2857142857142857,1.0,False,False,False,False,False,FP
+Rob Suderman,suderman@google.com,superryanguo,superryanguo@gmail.com,0.5,0.6,0.2666666666666667,0.0,False,False,False,False,False,FP
+Chenliang Xu,chenliangx@google.com,Ian Hua,ianhua@google.com,0.5263157894736843,0.375,0.5,0.4,False,False,False,True,False,FP
+Krish Ravindranath,kr-ish@users.noreply.github.com,Krishna Somani,krishnasomani272005@gmail.com,0.5,0.4,0.8333333333333334,0.2222222222222222,False,True,False,False,False,FP
+Anna R,annarev@google.com,Seunghoon Park,seunghoonpark@google.com,0.4,0.4,0.3076923076923077,0.4,True,False,False,False,False,FP
+Dan Jarvis,daj@users.noreply.github.com,Rohan Jain,rohanj@google.com,0.6,0.4444444444444444,0.5,0.6,False,False,False,False,False,FP
+Ian Langmore,langmore@google.com,Lianmin Zheng,lianminzheng@gmail.com,0.48,0.5,0.6,0.3076923076923077,False,True,False,False,False,FP
+Ivan Zhang,ivan@ivanzhang.ca,Yifan WANG,yifanwang1993@gmail.com,0.7,0.3529411764705882,0.6666666666666667,0.6666666666666667,False,False,False,False,False,FP
+Chen Guoyin,guoyin.chen@gmail.com,Tianchen Liu,liutianchen@google.com,0.5217391304347826,0.6363636363636364,0.6666666666666667,0.2222222222222222,False,False,False,False,False,FP
+Cheng Ren,rencheng311@gmail.com,Yuncheng Li,raingomm@gmail.com,0.6,0.3157894736842105,0.7692307692307692,0.0,False,False,False,False,False,FP
+Kaifeng Chen,francischen@google.com,chengzhi chen,chenzhiwo@139.com,0.64,0.4,0.4,1.0,False,False,True,False,False,FP
+Hans Gaiser,j.c.gaiser@delftrobotics.com,Johan Gras,johan.gras@arm.com,0.6666666666666667,0.5,0.6666666666666667,0.6,False,False,False,False,False,FP
+LI Yi,liyi.novo@gmail.com,blueyi,blueyiniu@qq.com,0.5454545454545454,0.4444444444444444,0.5,0.0,True,False,False,False,False,FP
+Kenta Yonekura,yoneken@ieee.org,YoungSeok Yoon,youngseokyoon@google.com,0.3571428571428571,0.6,0.1428571428571429,0.5,False,False,False,False,False,FP
+Kan Chen,chenkan5@huawei.com,armkevincheng,67395479+armkevincheng@users.noreply.github.com,0.5714285714285714,0.2666666666666667,0.25,0.0,True,False,False,False,False,FP
+Yang Sheng,yang.sheng@intel.com,xiangzez,xiangze.zhang@intel.com,0.4444444444444444,0.6086956521739131,0.5,0.0,False,False,False,False,False,FP
+Jennifer Guo,jennifer.jinyuan.guo@gmail.com,Julia Guo,153684546+juliagmt-google@users.noreply.github.com,0.5714285714285714,0.2222222222222222,0.3076923076923077,1.0,False,False,True,False,False,FP
+Alex Itkes,38556752+alexitkes@users.noreply.github.com,Alexis Praga,alexis.praga@gmail.com,0.5454545454545454,0.4,0.8,0.0,False,True,False,False,False,FP
+Daniel Rasmussen,daniel.rasmussen@appliedbrainresearch.com,Daniel Situnayake,daniel@edgeimpulse.com,0.6060606060606061,0.5454545454545454,1.0,0.3157894736842105,False,False,False,True,False,FP
+Dan Dascalescu,dandv@google.com,Dandelion Mané,dandelion@google.com,0.4285714285714286,0.5714285714285714,0.5,0.2857142857142857,False,True,False,False,False,FP
+Adam Hillier,7688302+AdamHillier@users.noreply.github.com,Adam Richter,adamrichter4@gmail.com,0.6666666666666667,0.3870967741935484,1.0,0.4285714285714286,False,True,False,False,False,FP
+Yang Sheng,yang.sheng@intel.com,Yanping Huang,huangyp@google.com,0.6956521739130435,0.3529411764705882,0.7272727272727273,0.6,False,False,False,False,False,FP
+Zhenyu Guo,imzhenyu@outlook.com,zhongyuk,zhongyuk@users.noreply.github.com,0.5555555555555556,0.625,0.7142857142857143,0.0,False,False,False,False,False,FP
+Max H. Gerlach,git@maxgerlach.de,RoboSchmied,github@roboschmie.de,0.25,0.6666666666666667,0.1428571428571429,0.0,False,False,False,False,False,FP
+Karol M. Langner,langner@google.com,Malcolm Slaney,malcolm@ieee.org,0.6206896551724138,0.1428571428571429,0.5,0.5333333333333333,False,False,False,False,False,FP
+Chen Yu,chenyyuio@gmail.com,Peng Yu,yupbank@users.noreply.github.com,0.7142857142857143,0.25,0.5,1.0,False,False,False,False,False,FP
+Shan Han,hanshan@google.com,Shawn Lu,xiaoxlu@google.com,0.625,0.1428571428571429,0.8888888888888888,0.0,False,False,False,False,False,FP
+Natanael,nmcardoso@users.noreply.github.com,Nathan Luehr,nluehr@nvidia.com,0.6,0.2666666666666667,0.7142857142857143,0.0,False,False,False,False,False,FP
+Peng Wang,wangpeng@google.com,pengwa,pengwa@microsoft.com,0.8,0.5714285714285714,0.8,0.0,False,True,False,False,False,FP
+Ling Zhang,lingliangz@gmail.com,Yue Zhang,cijianzy@gmail.com,0.631578947368421,0.5555555555555556,0.0,1.0,False,False,False,False,False,FP
+AG Ramesh,ag.ramesh@intel.com,K Yasaswi Sri Chandra Gandhi,yasaswisrichandragandhi@gmail.com,0.2702702702702703,0.25,0.0,0.1875,False,True,False,False,False,FP
+Jeongkyu Shin,inureyes@gmail.com,Johnny Lim,izeye@naver.com,0.5217391304347826,0.6153846153846154,0.5714285714285714,0.2857142857142857,False,False,False,False,False,FP
+Luheng He,luheng@uw.edu,chengzhi chen,chenzhiwo@139.com,0.6363636363636364,0.4,0.5714285714285714,0.6666666666666667,False,False,False,False,False,FP
+Christian Sachs,sachs.christian@gmail.com,Christian Steinmeyer,christian-steinmeyer@users.noreply.github.com,0.6285714285714286,0.5142857142857142,1.0,0.1333333333333333,False,True,False,True,False,FP
+Shaogang Wang,35983922+shawnwang18@users.noreply.github.com,alanwang93,yifanwang1993@gmail.com,0.6086956521739131,0.4242424242424242,0.4444444444444444,0.0,False,False,False,False,False,FP
+Felix E. Klee,felix.klee@inka.de,Felix Vollmer,felixvollmer@gmail.com,0.64,0.6363636363636364,1.0,0.3076923076923077,False,True,False,False,False,FP
+Neil Han,neil.han@gmail.com,Wanlu Zhang,wanluzhang@google.com,0.631578947368421,0.5555555555555556,0.4444444444444444,0.75,True,False,False,False,False,FP
+Jonathan DEKHTIAR,contact@jonathandekhtiar.eu,Jonathan,sifreed77@gmail.com,0.64,0.0,1.0,0.0,False,False,False,False,False,FP
+Jason Morton,jason.morton@gmail.com,Son Tuan Vu,vuson@google.com,0.5217391304347826,0.3529411764705882,0.75,0.3076923076923077,False,False,False,True,False,FP
+Aadhitya A,aadhitya864@gmail.com,Andrew Myers,andru@cs.cornell.edu,0.2727272727272727,0.25,0.2857142857142857,0.0,True,False,False,False,False,FP
+Aris L,arisliang@users.noreply.github.com,Joan Thibault,joan.thibault@ens-rennes.fr,0.3157894736842105,0.2727272727272727,0.25,0.2222222222222222,True,False,False,False,False,FP
+Wang, Yanzhang,Zenong Zhang,zenong@google.com,0.375,0.4,0.4,0.0,False,False,True,False,False,FP
+Tom Cobley,cobley@google.com,Tom Forbes,tom@tomforb.es,0.7,0.2222222222222222,1.0,0.5,False,False,False,False,False,FP
+Abin Shahab,ashahab@linkedin.com,Arpit Shah,ashah@ambiqmicro.com,0.6666666666666667,0.8333333333333334,0.4444444444444444,0.8,False,False,True,False,False,FP
+Hanton Yang,hanton.yang@gmail.com,Huanming Fang,huanmingf@google.com,0.6666666666666667,0.5,0.5714285714285714,0.75,False,False,False,False,False,FP
+Chris Minge,chrisminge@google.com,Christian Goll,cgoll@suse.de,0.64,0.2666666666666667,0.7142857142857143,0.2222222222222222,False,False,False,False,False,FP
+Jevin Jiang,jevinjiang@google.com,Letian Kang,letian.kang@intel.com,0.6363636363636364,0.5714285714285714,0.5454545454545454,0.6666666666666667,False,False,False,False,False,FP
+Jonathan Kyl,jonathan5kyl@gmail.com,Jonathan,sifreed77@gmail.com,0.8,0.0,1.0,0.0,False,False,False,False,False,FP
+Mehdi Amini,mamini@nvidia.com,Sami Kama,kamsami@amazon.com,0.5,0.6153846153846154,0.4444444444444444,0.4444444444444444,False,False,False,False,False,FP
+A. Rosenberg Johansen,alexander@herhjemme.dk,MichelBr,michel.brabants@gmail.com,0.2142857142857143,0.25,0.0,0.0,False,True,False,False,False,FP
+Feng Wang,wffw@google.com,Wang, Yanzhang,0.6153846153846154,0.0,0.5,0.0,False,False,False,False,False,FP
+Xiao Yu,fishx@google.com,Xiaoyu Tao,xioryutor@gmail.com,0.7058823529411764,0.1428571428571429,0.8,0.0,True,False,False,False,False,FP
+Jane Liu,janeliu@nvidia.com,Johan Ju,johanj93@gmail.com,0.625,0.4,0.6666666666666667,0.4,False,False,False,False,False,FP
+Yifan Xiao,xiaoyifan@google.com,Yu Xiao,xiaoyux@google.com,0.7058823529411764,0.625,0.2857142857142857,1.0,True,False,True,False,False,FP
+Adam Weiss,adam@signal11.com,Disi A,adis@live.cn,0.375,0.5,0.25,0.0,False,False,True,False,False,FP
+Artëm Sobolev,artsobolev@users.noreply.github.com,Jared Smolens,jared.smolens@arm.com,0.6153846153846154,0.5217391304347826,0.6,0.5714285714285714,False,False,False,False,False,FP
+Won Jeon,won.jeon@arm.com,Won Jong Jeon,wjjeon@gmail.com,0.7619047619047619,0.7142857142857143,1.0,0.6153846153846154,True,False,False,True,False,FP
+Sagi,saginadir@gmail.com,sandip,sandip.aero@gmail.com,0.6,0.6,0.6,1.0,False,False,False,False,False,FP
+Daniel Cardenas,DanielCar@google.com,danielgordon10,danielgordon10@gmail.com,0.6206896551724138,0.5217391304347826,0.6,0.0,False,False,False,False,False,FP
+Yuan Yu,yuanbyu@google.com,Yun Ni,yunn@google.com,0.6153846153846154,0.5454545454545454,0.8571428571428572,0.0,True,False,False,False,False,FP
+Junqin Zhang,zhjunqin@gmail.com,Yue Zhang,cijianzy@gmail.com,0.6666666666666667,0.375,0.2222222222222222,1.0,False,False,False,False,False,FP
+Rachel Lim,lim.rachelys@gmail.com,lipracer,lipracer@gmail.com,0.4444444444444444,0.6,0.5714285714285714,0.0,False,False,False,False,False,FP
+Haakan Younes,hyounes@google.com,Håkon Sandsmark,hakons@graphcore.ai,0.5,0.6153846153846154,0.7272727272727273,0.2666666666666667,False,False,False,False,False,FP
+Felix Wang,wfelix@google.com,Yifei Feng,yifeif@users.noreply.github.com,0.6,0.5,0.6,0.5,False,False,False,False,False,FP
+Dayananda-V,dayanandasiet@gmail.com,Tanmay Das,dtanmay@google.com,0.5,0.4,0.375,0.0,False,False,True,False,False,FP
+Yuchen Zhang,yuchenzhang@google.com,Yuncheng Li,raingomm@gmail.com,0.6086956521739131,0.3157894736842105,0.8571428571428572,0.0,False,False,False,False,False,FP
+Hanchen Li,lihanchen@users.noreply.github.com,Jane Liu,janeliu@nvidia.com,0.6666666666666667,0.375,0.5454545454545454,0.8,False,False,False,False,False,FP
+Dan Mané,danmane@gmail.com,Dandelion Man?,dandelion@google.com,0.6666666666666667,0.5,0.5,0.8571428571428572,False,False,True,False,False,FP
+Michael Brase,mbrase@google.com,Michael,konobeev.michael@gmail.com,0.7,0.2727272727272727,1.0,0.0,False,True,False,False,False,FP
+Frank Chen,frankchn@gmail.com,Frank Chen,frankchn@google.com,1.0,1.0,1.0,1.0,False,True,False,True,False,TP
+Hong Shin,hongshin@google.com,zhangshijin,zhangshijin@ict.ac.cn,0.7,0.736842105263158,0.4,0.0,False,False,False,False,False,FP
+Yi-Fan Chen,yifanchen@google.com,Yin Zhang,yinzz@google.com,0.631578947368421,0.4285714285714286,0.75,0.4444444444444444,False,False,False,False,False,FP
+Rüdiger Busche,ruedigerbusche@web.de,fredbertsch,fredbertsch@google.com,0.56,0.64,0.4444444444444444,0.0,False,False,False,False,False,FP
+Harry Zhang,harryz@google.com,Zhang, Xiangze,0.625,0.2857142857142857,0.4,0.0,False,False,False,False,False,FP
+Sang Han,jjangsangy@users.noreply.github.com,shenhanc78,shenhan@google.com,0.5555555555555556,0.3529411764705882,0.4285714285714286,0.0,True,False,False,False,False,FP
+Martin Englund,martin@englund.nu,Martin Hwasser,martin.hwasser@northvolt.com,0.5714285714285714,0.6,1.0,0.1428571428571429,False,True,False,False,False,FP
+Sheng Yang,yang.sheng@intel.com,Zenong Zhang,zenong@google.com,0.6363636363636364,0.375,0.5454545454545454,0.6666666666666667,False,False,False,False,False,FP
+Roman Dzhabarov,rdzhabarov@google.com,Ron Shapiro,ronshapiro@google.com,0.6153846153846154,0.5,0.75,0.5,False,False,False,False,False,FP
+Chen Sun,chensunx@google.com,Wen yun,shiqing.fsq@alibaba-inc.com,0.6666666666666667,0.3157894736842105,0.5714285714285714,0.6666666666666667,False,False,False,False,False,FP
+MyungJoo Ham,myungjoo.ham@samsung.com,Yun Ni,yunn@google.com,0.4444444444444444,0.375,0.5454545454545454,0.0,False,False,False,True,False,FP
+Andrew Stepanov,standy66@users.noreply.github.com,Andrew Zhang,yunandrew@google.com,0.6666666666666667,0.3529411764705882,1.0,0.3076923076923077,False,False,False,False,False,FP
+Mike Traynor,mike.sk.traynor@gmail.com,Ray Kim,msca8h@naver.com,0.3157894736842105,0.2857142857142857,0.0,0.0,False,False,False,True,False,FP
+Lin Min,mavenlin@users.noreply.github.com,Yin Li,liyinhgqw@gmail.com,0.6153846153846154,0.3529411764705882,0.6666666666666667,0.4,False,False,False,False,False,FP
+NORTHAMERICA\vistepan,vistepan@microsoft.com,aymericdamien,aymeric.damien@gmail.com,0.6060606060606061,0.2727272727272727,0.6060606060606061,1.0,False,False,False,False,False,FP
+Daniel Rodriguez,df.rodriguez143@gmail.com,Daniel Situnayake,dansitu@google.com,0.6060606060606061,0.2727272727272727,1.0,0.3157894736842105,False,False,False,False,False,FP
+Andrei Pikas,github@mail.api.win,Andrey Pikas,github@mail.api.win,0.9166666666666666,1.0,0.8333333333333334,1.0,False,False,False,False,True,TP
+James Hilliard,james.hilliard1@gmail.com,James Hollyer,jameshollyer@google.com,0.7407407407407407,0.6666666666666667,1.0,0.5333333333333333,False,True,False,True,False,FP
+Luke Hutton,luke.hutton@arm.com,Tim H,git@timhartz.de,0.25,0.1428571428571429,0.0,0.2857142857142857,False,False,True,False,False,FP
+Daniel Situnayake,dan@edgeimpulse.com,DavidNorman,davidn@graphcore.ai,0.3571428571428571,0.6666666666666667,0.3529411764705882,0.0,False,False,False,False,False,FP
+Sachin Prasad,sachinprasad@google.com,Sebastian Raschka,mail@sebastianraschka.com,0.6,0.25,0.5333333333333333,0.6153846153846154,False,False,False,False,False,FP
+ExplodingCabbage,markamery@btinternet.com,Parker Schuh,parkers@google.com,0.2142857142857143,0.625,0.2727272727272727,0.0,False,False,False,False,False,FP
+Derek Mauro,dmauro@google.com,Dimitris Vardoulakis,dimvar@users.noreply.github.com,0.3870967741935484,0.6666666666666667,0.3076923076923077,0.375,False,False,False,False,False,FP
+gaohuazuo,gaohuazuo@gmail.com,shaohua,shaohua.zhang@intel.com,0.625,0.5454545454545454,0.625,1.0,False,False,False,False,False,FP
+Hans Gaiser,j.c.gaiser@delftrobotics.com,Lukasz Kaiser,lukaszkaiser@gmail.com,0.6666666666666667,0.4545454545454546,0.4,0.8333333333333334,False,False,False,False,False,FP
+Leicong Li,leicongli@gmail.com,lingzhi98,103185827+lingzhi98@users.noreply.github.com,0.5263157894736843,0.3571428571428571,0.5,0.0,True,False,False,False,False,FP
+Maciej,mbajkowski@hotmail.com,machineko,42299606+machineko@users.noreply.github.com,0.6666666666666667,0.2857142857142857,0.6666666666666667,1.0,False,False,False,False,False,FP
+Bart Chrzaszcz,bartchr@google.com,Bart Coppens,kde@bartcoppens.be,0.5384615384615384,0.0,1.0,0.25,False,False,False,True,False,FP
+Shunya Ueta,shunyaueta01@gmail.com,Suyog Gupta,suyoggupta@google.com,0.6363636363636364,0.5454545454545454,0.5454545454545454,0.6666666666666667,False,False,False,False,False,FP
+Andy Lou,andylou@google.com,Anirudh Koul,anirudhkoul@yahoo.com,0.6,0.5555555555555556,0.5454545454545454,0.5714285714285714,False,False,False,False,False,FP
+Anna R,annarev@google.com,panmari,smmuzi@gmail.com,0.6153846153846154,0.0,0.5454545454545454,0.0,False,False,False,False,False,FP
+David Truby,david.truby@gmail.com,David Truong,mrdavey@users.noreply.github.com,0.782608695652174,0.4444444444444444,1.0,0.5454545454545454,False,False,False,True,False,FP
+Wei Wang,wei.v.wang@intel.com,Yilei Yang,yileiyang9@gmail.com,0.6666666666666667,0.5,0.5,0.75,False,False,False,False,False,FP
+Chong Yan,yanchongabroad@gmail.com,Yan Chen,yanchen036@gmail.com,0.3529411764705882,0.5,0.25,0.2857142857142857,True,False,False,True,False,FP
+A. Rosenberg Johansen,alexander@herhjemme.dk,Luiz Henrique Soares,luizhenriquesoares91@gmail.com,0.4,0.3448275862068966,0.0,0.4242424242424242,False,True,False,False,False,FP
+Dan Douthit,danieldouthit@gmail.com,Daniel Ylitalo,daniel.ylitalo@mytaste.com,0.48,0.5925925925925926,0.6666666666666667,0.2857142857142857,False,True,False,False,False,FP
+Gu Wang,wangg12@users.noreply.github.com,Wei Wang,wei4.wang@intel.com,0.6666666666666667,0.5,0.0,1.0,True,False,True,False,False,FP
+Jevin Jiang,jevinjiang@google.com,ZihengJiang,ziheng@apache.org,0.6363636363636364,0.375,0.375,0.0,False,False,False,False,False,FP
+G. Hussain Chinoy,ghchinoy@gmail.com,Masahiro Hiramori,mhg00g13@gmail.com,0.4242424242424242,0.125,0.0,0.2727272727272727,False,True,False,False,False,FP
+Marc Fisher II,fisherii@google.com,MarcoFalke,falke.marco@gmail.com,0.5,0.3157894736842105,0.5714285714285714,0.0,False,True,False,False,False,FP
+Andrew Dai,adai@google.com,Andrew Harp,andrewharp@google.com,0.7619047619047619,0.4285714285714286,1.0,0.2857142857142857,False,True,False,False,False,FP
+Mahmoud Aslan,mahmoudaslan@outlook.com,Sachin M,sachin.muradi@intel.com,0.2857142857142857,0.4,0.3076923076923077,0.0,False,False,True,False,False,FP
+Jian Li,jianlijianli@google.com,Ming Li,ming.george.li@gmail.com,0.7142857142857143,0.3076923076923077,0.5,1.0,False,False,False,False,False,FP
+Cheng Chang,myairia@gmail.com,chengzhi chen,chenzhiwo@139.com,0.75,0.125,0.7692307692307692,0.6666666666666667,False,False,False,False,False,FP
+JiangXIAO,infinix.xiao@gmail.com,jiefangxuanyan,505745416@qq.com,0.6086956521739131,0.0,0.6086956521739131,1.0,False,False,False,False,False,FP
+Elliot Saba,staticfloat@gmail.com,T Coxon,97948946+tttc3@users.noreply.github.com,0.2222222222222222,0.24,0.2857142857142857,0.0,False,False,False,True,False,FP
+Letian Kang,letian.kang@intel.com,Yi-Lin Juang,frankyjuang@gmail.com,0.6363636363636364,0.5454545454545454,0.5454545454545454,0.6666666666666667,False,False,False,False,False,FP
+Peng Meng,pengmeng@tencent.com,Victor Peng,zpeng@nuro.ai,0.4,0.6153846153846154,0.0,0.75,False,False,False,False,False,FP
+Sandip Giri,sgiri@us.ibm.com,sandip,sandip.aero@gmail.com,0.7058823529411764,0.375,1.0,0.0,False,False,False,False,False,FP
+Aris L,arisliang@users.noreply.github.com,Brian Lee,brianklee@google.com,0.5333333333333333,0.4444444444444444,0.4444444444444444,0.5,True,False,False,False,False,FP
+Dandelion Mané,danmane@gmail.com,Daniel Situnayake,dan@edgeimpulse.com,0.5806451612903225,0.6,0.6666666666666667,0.2857142857142857,False,False,False,False,False,FP
+Ajay P,paiajay@amazon.com,Nupur Garg,nupurgarg@google.com,0.125,0.25,0.0,0.0,True,False,False,False,False,FP
+Andrew Dai,andy.dai@gmail.com,Andy Davis,andydavis@google.com,0.7,0.8235294117647058,0.6,0.75,False,False,False,True,False,FP
+Aadhitya A,aadhitya864@gmail.com,Abhi Agg,abhi@abhitopia.com,0.5555555555555556,0.4,0.5,0.5,True,False,False,False,False,FP
+Yao Zhang,yaozhang@google.com,shaohua,shaohua.zhang@intel.com,0.5,0.6666666666666667,0.4,0.0,False,False,False,False,False,FP
+Allen Lavoie,allenlavoie@gmail.com,Palmer Lao,palmer.lao@gmail.com,0.6363636363636364,0.5714285714285714,0.5454545454545454,0.6666666666666667,False,False,False,False,False,FP
+Cameron Chen,cameron.ph.chen@gmail.com,Chao,cchen104@amd.com,0.375,0.4347826086956522,0.5454545454545454,0.0,True,False,False,False,False,FP
+Tao Wang,wangtao@google.com,Yifan WANG,yifanwang1993@gmail.com,0.6666666666666667,0.4,0.25,1.0,False,False,False,False,False,FP
+Ken Franko,kfranko@google.com,Nicola Ferralis,feranick@hotmail.com,0.4,0.6666666666666667,0.2222222222222222,0.4285714285714286,False,False,False,False,False,FP
+Daniel Nguyen,nguyendaniel@google.com,Daniel Visentin,dvisentin@google.com,0.6428571428571428,0.2857142857142857,1.0,0.2857142857142857,False,False,False,False,False,FP
+Hanhan Wang,hanchung@google.com,Haoliang Zhang,haoliang@google.com,0.64,0.5,0.5714285714285714,0.6666666666666667,False,False,False,False,False,FP
+Kanit Wongsuphasawat,kanitw@gmail.com,Katherine Wu,kathywu@google.com,0.375,0.6153846153846154,0.4285714285714286,0.25,False,False,False,False,False,FP
+Jiajia Li,jiajia.li@intel.com,Jiawei Xia,jiaweix@google.com,0.631578947368421,0.5,0.6666666666666667,0.4,False,False,False,False,False,FP
+Alan Liu,poulsbo@users.noreply.github.com,Jian Lin,lj@linjian.org,0.625,0.2222222222222222,0.5,0.6666666666666667,False,False,False,False,False,FP
+Chengji Yao,yaochengji@hotmail.com,Jingxuan He,LostBenjamin@users.noreply.github.com,0.2727272727272727,0.4545454545454546,0.2666666666666667,0.0,False,False,True,False,False,FP
+Evan Rosen,embr@google.com,Yang Sheng,yang.sheng@intel.com,0.6,0.1428571428571429,0.5,0.6,False,False,False,False,False,FP
+Jae H. Yoo,jaeyoo@google.com,JaehunRyu,jaehunryu@icloud.com,0.5555555555555556,0.5333333333333333,0.5,0.0,False,True,False,False,False,FP
+Aadhitya A,aadhitya864@gmail.com,Balint Cristian,cristian.balint@gmail.com,0.4,0.3076923076923077,0.4285714285714286,0.2222222222222222,True,False,False,False,False,FP
+A. Unique TensorFlower,gardener@tensorflow.org,oujiafan,oujiafan@gmail.com,0.2068965517241379,0.25,0.2222222222222222,0.0,False,True,False,False,False,FP
+Sana Damani,sdamani.gt@gmail.com,Shitian Ni,shitian.ni@gmail.com,0.5714285714285714,0.4,0.5454545454545454,0.5,False,False,True,False,False,FP
+Shawn Wang,shawnw@nvidia.com,Shibo Wang,shibow@google.com,0.7,0.5,0.4,1.0,False,False,False,False,False,FP
+David Svantesson-Yeung,david.svantesson-yeung@arm.com,Divya S,divyasreepat@google.com,0.3571428571428571,0.3529411764705882,0.4,0.125,False,False,True,False,False,FP
+Disi A,adis@live.cn,imsheridan,xiaoyudong0512@gmail.com,0.5,0.2222222222222222,0.4285714285714286,0.0,True,False,False,False,False,FP
+Hyojun Kim,hyojun@google.com,Jun Jiang,junjiang@google.com,0.5263157894736843,0.4285714285714286,0.6666666666666667,0.25,False,False,False,True,False,FP
+Sagi,saginadir@gmail.com,Vagif,KyotoSunshine@users.noreply.github.com,0.6666666666666667,0.2727272727272727,0.6666666666666667,1.0,False,False,False,False,False,FP
+Can Wang,canwan@microsoft.com,Yaning Liang,yaning@google.com,0.6,0.5,0.4444444444444444,0.6666666666666667,False,False,False,False,False,FP
+J Alammar,alammar@gmail.com,japm48,japm48gh@gmail.com,0.4,0.2666666666666667,0.2857142857142857,0.0,False,True,False,False,False,FP
+Michael Benfield,mbenfield@google.com,Michael Holman,michhol@microsoft.com,0.6,0.375,1.0,0.1428571428571429,False,False,False,False,False,FP
+Daniel Situnayake,daniel@edgeimpulse.com,Daniel Ylitalo,daniel@blodan.se,0.6451612903225806,1.0,1.0,0.3529411764705882,False,False,False,False,False,FP
+Daniel Nguyen,nguyendaniel@google.com,Daniel Situnayake,dan@edgeimpulse.com,0.6666666666666667,0.4,1.0,0.375,False,False,False,False,False,FP
+Aaron Ma,aaronhma@gmail.com,Aman Patel,amanpatel599@gmail.com,0.5555555555555556,0.4,0.6666666666666667,0.2857142857142857,True,False,False,False,False,FP
+Ajay P,paiajay@amazon.com,Jay Shi,xiaojies@google.com,0.6153846153846154,0.4,0.8571428571428572,0.0,False,False,False,False,False,FP
+Cheng CHEN,chencheng.kit@bytedance.com,Michael Chinen,mchinen@google.com,0.6666666666666667,0.5,0.5,0.8,False,False,False,False,False,FP
+Amit Patankar,av8ramit@yahoo.com,Rasmi Elasmar,rasmi@google.com,0.5384615384615384,0.6153846153846154,0.6666666666666667,0.4,False,False,False,False,False,FP
+Sachin Prasad,sachinprasad@google.com,sachinmuradi,sachin.muradi@intel.com,0.72,0.72,0.6666666666666667,0.0,False,False,False,False,False,FP
+Kimberly,kmilam@google.com,Michael Gielda,mgielda@antmicro.com,0.2727272727272727,0.6153846153846154,0.4,0.0,False,False,False,False,False,FP
+Frank Li,lif@google.com,Tian Lin,tianlin@google.com,0.625,0.4,0.4444444444444444,0.8,False,False,False,False,False,FP
+Chao Chen,cchen104@amd.com,Huang Chen-Yi,chenyihuang001@gmail.com,0.6666666666666667,0.4545454545454546,0.4444444444444444,0.8,True,False,False,False,False,FP
+Chenliang Xu,chenliangx@google.com,Liangliang He,lliang.he@gmail.com,0.56,0.5263157894736843,0.631578947368421,0.0,False,False,True,False,False,FP
+Ehsan Kia,contact@ehsankia.com,Shota,shotat@users.noreply.github.com,0.2857142857142857,0.6153846153846154,0.4,0.0,False,False,False,False,False,FP
